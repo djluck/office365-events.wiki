@@ -12,7 +12,7 @@ Please include the [accounts-azure-active-directory](https://atmospherejs.com/wi
         .subject("This is the subject")
         .bodyHtml("<b>This is the body</b> Its using html!")
         //attendees accepts a user id, an array of user ids, a user or an array of users
-        .attendees(Meteor.users.find())
+        .attendees(Meteor.users.find().fetch())
         .location("The test room")
         //Office 365 requires a UTC time for start/end date times.
         //startsAt/endsAt require a moment timezone object to specify the correct UTC time and zone offset
